@@ -3,39 +3,160 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dalicco Q&A - We've Moved</title>
+<title>SAFETY HUB - DA-LICCO</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:linear-gradient(135deg,#0b1e4b,#155eef 55%,#38bdf8);color:#fff}
-.card{width:100%;max-width:420px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:36px 24px;text-align:center;backdrop-filter:blur(10px);box-shadow:0 20px 50px rgba(0,0,0,.35)}
-.logo{width:84px;height:84px;margin:0 auto 18px;border-radius:22px;background:#fff;color:#155eef;display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:900}
-.small{letter-spacing:3px;font-size:12px;opacity:.85;margin-bottom:10px}
-h1{font-size:30px;line-height:1.2;margin-bottom:14px}
-p{font-size:16px;line-height:1.6;opacity:.95;margin-bottom:14px}
-.btn{display:block;text-decoration:none;padding:15px;border-radius:14px;font-weight:800;margin-top:12px}
-.main{background:#fff;color:#155eef;font-size:17px}
-.ghost{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.35)}
-.footer{margin-top:22px;font-size:13px;opacity:.85;line-height:1.6}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Arial Black',Arial,sans-serif}
+body{background:#070310;min-height:100vh;color:#fff;padding:20px}
+.wrap{max-width:430px;margin:0 auto}
+.card{background:#0f0a24;border-radius:20px;padding:30px 24px;text-align:center;border:2px solid #2a1a5e;box-shadow:0 0 40px rgba(124,58,237,.4);margin-bottom:20px}
+.logo{width:95px;height:95px;background:linear-gradient(135deg,#2563EB,#A855F7);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;margin:0 auto 14px;border:3px solid #fff}
+h1{font-size:32px} h1 span{background:linear-gradient(90deg,#3B82F6,#A855F7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+h2{font-size:22px;margin-bottom:10px} h2 span{color:#A855F7}
+.sub{color:#a5b4fc;font-size:13px;margin:10px 0 20px;line-height:1.6}
+.badge{display:inline-block;background:linear-gradient(90deg,#1e40af,#6d28d9);padding:8px 18px;border-radius:20px;font-size:13px;margin-bottom:20px}
+.btn{width:100%;background:linear-gradient(90deg,#2563EB,#9333EA);color:#fff;border:none;padding:16px;border-radius:12px;font-size:16px;font-weight:900;cursor:pointer;display:block;text-decoration:none;margin-bottom:12px}
+.btn-green{background:linear-gradient(90deg,#16a34a,#22c55e)}
+.btn-outline{background:#1e1b4b;border:2px solid #4338ca}
+.box{text-align:left;background:#1e1b4b;border:2px solid #312e81;border-radius:12px;padding:15px;margin-top:14px;font-size:13px;line-height:1.8;color:#c7d2fe}
+.box b{color:#fff}
+input[type=text]{width:100%;background:#1e1b4b;border:2px solid #4338ca;border-radius:12px;color:#fff;padding:15px;font-size:15px;margin-bottom:12px;outline:none}
+label{display:block;margin-bottom:10px;text-align:left}
+.result{margin-top:12px;font-weight:900;line-height:1.6}
 </style>
 </head>
 <body>
+<div class="wrap">
+
 <div class="card">
-<div class="logo">D</div>
-<div class="small">DALICCO Q&A</div>
-<h1>We've Moved 🚀</h1>
-<p>Dalicco Q&A has been moved to a new site / link.</p>
-<p>Tap below to continue. Notifications are now working on the new site 🔔</p>
+<div class="logo">🛡️</div>
+<h1>SAFETY <span>HUB</span></h1>
+<p class="sub">DA-LICCO TEACHES YOU HOW TO STAY SAFE<br>FROM BAD BOTS & SCAMMERS</p>
+<div class="badge">🛡️ LIVE NOW • FREE • NO SIGNUP</div>
+<a class="btn btn-green" href="https://whatsapp.com/channel/0029VbEGWN1DTkJw4i7ry919" target="_blank">FOLLOW FOR SAFETY TIPS →</a>
+<a class="btn btn-outline" href="https://daliccosakhile09.github.io/Da-licco-Hub/">← BACK TO DA-LICCO HUB</a>
+</div>
 
-<a class="btn main" id="newSiteBtn" href="https://daliccosakhile09.github.io/">View New Site →</a>
-<a class="btn ghost" href="https://whatsapp.com/channel/0029VbEGWN1DTkJw4i7ry919" target="_blank">Follow DA-LICCO Updates 🥲</a>
-<a class="btn ghost" href="https://whatsapp.com/channel/0029VbDoScZ23n3k4WE6mz2D" target="_blank">Follow Ink & Thoughts 💜</a>
-<a class="btn ghost" href="https://wa.me/27786436908?text=Hi%20Dalicco%2C%20I%20have%20a%20suggestion%20for%20the%20app" target="_blank">Chat With The Owner (Text Only, No Calls)</a>
+<div class="card">
+<h2>🔗 SCAM <span>LINK CHECKER</span></h2>
+<p class="sub">Paste a suspicious link. We check it here, nothing is sent anywhere.</p>
+<input type="text" id="linkInput" placeholder="Paste link here...">
+<button class="btn" onclick="checkLink()">CHECK LINK</button>
+<div id="linkResult" class="result"></div>
+</div>
 
-<p class="footer">Thanks for your support 💙<br>For updates & suggestions, chat with the owner.</p>
+<div class="card">
+<h2>🎭 FAKE PAIRING <span>DETECTOR</span></h2>
+<p class="sub">Tick YES if the pairing site does this:</p>
+<div class="box" id="pairCheck">
+<label><input type="checkbox"> Asks for OTP / SMS code</label>
+<label><input type="checkbox"> Asks for bank PIN / password</label>
+<label><input type="checkbox"> No owner name / no channel</label>
+<label><input type="checkbox"> Promises free data / money</label>
+<label><input type="checkbox"> Link looks weird (.xyz, free-win, verify-now)</label>
+</div>
+<button class="btn" onclick="checkPairing()" style="margin-top:14px">CHECK SITE</button>
+<div id="pairResult" class="result"></div>
+</div>
+
+<div class="card">
+<h2>👀 HOW TO <span>SPOT A BOT USER</span></h2>
+<div class="box">
+<b>1. REPLIES TOO FAST, 24/7</b><br>Human sleeps. Bot doesn't.<br><br>
+<b>2. SAME MESSAGE TO EVERYONE</b><br>Copy-paste replies, no real convo.<br><br>
+<b>3. LINK IN EVERY MESSAGE</b><br>"Click here to win" = TRAP.<br><br>
+<b>4. NO PROFILE PIC / FAKE PIC</b><br>Stolen pic, number just created.<br><br>
+<b>5. ASKS FOR CODE / PIN</b><br>🚨 NEVER share WhatsApp code, OTP, or PIN.
+</div>
+<div class="box" style="border-color:#ef4444"><b style="color:#fca5a5">🚨 GOLDEN RULE:</b><br>NO REAL BOT WILL EVER ASK FOR YOUR CODE, PIN, OR OTP. BLOCK + REPORT.</div>
+</div>
+
+<div class="card">
+<h2>😈 WHAT <span>BAD BOTS CAN DO</span></h2>
+<div class="box">
+<b>📥 STEAL YOUR INFO</b><br>Fake pairing sites steal your session.<br><br>
+<b>👥 HIJACK YOUR GROUPS</b><br>Kicks everyone, makes itself admin.<br><br>
+<b>💸 SCAM YOUR CONTACTS</b><br>"Send me money" to your friends.<br><br>
+<b>💥 CRASH YOUR WHATSAPP</b><br>Huge messages freeze your phone.<br><br>
+<b>👀 SPY ON STATUS</b><br>Save status / view-once secretly.
+</div>
+</div>
+
+<div class="card">
+<h2>🛡️ HOW TO <span>PROTECT YOURSELF</span></h2>
+<div class="box">
+<b>1. 2-STEP VERIFICATION ON</b><br>Settings > Account > Two-step verification<br><br>
+<b>2. NEVER SHARE PAIRING CODE</b><br>Only enter it YOURSELF.<br><br>
+<b>3. CHECK LINKED DEVICES WEEKLY</b><br>Unknown device? Log out.<br><br>
+<b>4. DON'T ADD UNKNOWN BOTS</b><br>Only trusted devs.<br><br>
+<b>5. TRUSTED ADMINS ONLY</b><br>Don't make everyone admin.
+</div>
+</div>
+
+<div class="card">
+<h2>✅ GOOD BOTS <span>VS ❌ BAD BOTS</span></h2>
+<div class="box">
+<b style="color:#4ade80">✅ GOOD BOT</b><br>• Shows owner + channel<br>• Never asks for code / PIN<br><br>
+<b style="color:#f87171">❌ BAD BOT</b><br>• Hides owner<br>• Asks for OTP / code<br>• Sends links non-stop
+</div>
+</div>
+
+<div class="card">
+<h2>☑️ SAFETY <span>CHECKLIST</span></h2>
+<div class="box" id="checklist">
+<label><input type="checkbox" onchange="updateScore()"> 2-Step Verification ON</label>
+<label><input type="checkbox" onchange="updateScore()"> Checked Linked Devices</label>
+<label><input type="checkbox" onchange="updateScore()"> Never shared OTP / Code</label>
+<label><input type="checkbox" onchange="updateScore()"> Only trusted admins</label>
+<label><input type="checkbox" onchange="updateScore()"> I can spot a bot</label>
+</div>
+<div id="safetyScore" class="result" style="color:#facc15">Score: 0/5 — Start ticking 👆</div>
+</div>
+
+<div class="card">
+<h2>🧠 QUICK <span>QUIZ</span></h2>
+<p class="sub">A bot asks for your 8-digit code. What do you do?</p>
+<button class="btn" onclick="quiz(true)">A) BLOCK + REPORT</button>
+<button class="btn btn-outline" onclick="quiz(false)">B) SEND IT</button>
+<div id="quizResult" class="result"></div>
+</div>
+
+<div class="card">
+<h2>🚨 GOT <span>SCAMMED?</span></h2>
+<div class="box">1. Log out all Linked Devices<br>2. Turn ON 2-Step Verification<br>3. Tell contacts "Don't send money"<br>4. Report the number<br>5. Chat Da Licco for help</div>
+<a class="btn btn-green" href="https://wa.me/27786436908" target="_blank" style="margin-top:14px">💬 CHAT DA LICCO →</a>
+<a class="btn btn-outline" href="https://daliccosakhile09.github.io/Da-licco-Hub/">← BACK TO HUB</a>
+</div>
+
 </div>
 <script>
-document.getElementById('newSiteBtn').href =
-  "https://daliccosakhile09.github.io/" + location.search;
+function checkLink(){
+  let link=document.getElementById('linkInput').value.toLowerCase().trim();
+  let el=document.getElementById('linkResult');
+  if(!link){el.innerHTML='⚠️ Paste a link first';el.style.color='#facc15';return;}
+  let bad=['free-data','free_data','win-','winner','verify-now','claim','bonus','gift','airtime-free','.xyz','.top','.click','whatsapp-gold','pairing-free','login-verify'];
+  let hits=bad.filter(w=>link.includes(w));
+  if(hits.length>=2){el.innerHTML='🚨 DANGER! This link looks like a scam.<br>Found: '+hits.join(', ');el.style.color='#ef4444';}
+  else if(hits.length===1){el.innerHTML='⚠️ RISKY. Be careful.<br>Found: '+hits[0];el.style.color='#facc15';}
+  else{el.innerHTML='✅ No scam signs found, but still be careful. Never enter OTP/PIN.';el.style.color='#4ade80';}
+}
+function checkPairing(){
+  let n=document.querySelectorAll('#pairCheck input:checked').length;
+  let el=document.getElementById('pairResult');
+  if(n>=2){el.innerHTML='🚨 FAKE / DANGEROUS SITE! Do NOT enter your number.';el.style.color='#ef4444';}
+  else if(n===1){el.innerHTML='⚠️ RISKY. Check owner and channel first.';el.style.color='#facc15';}
+  else{el.innerHTML='✅ Looks safer, but never share OTP/PIN.';el.style.color='#4ade80';}
+}
+function updateScore(){
+  let n=document.querySelectorAll('#checklist input:checked').length;
+  let el=document.getElementById('safetyScore');
+  el.innerHTML=n===5?'Score: 5/5 — YOU ARE SAFE 👑🛡️':'Score: '+n+'/5 — Keep going 💪';
+  el.style.color=n===5?'#4ade80':'#facc15';
+}
+function quiz(ok){
+  let el=document.getElementById('quizResult');
+  el.innerHTML=ok?'✅ CORRECT! Never share your code 👑':'❌ WRONG! Block + Report.';
+  el.style.color=ok?'#4ade80':'#ef4444';
+}
 </script>
 </body>
 </html>
